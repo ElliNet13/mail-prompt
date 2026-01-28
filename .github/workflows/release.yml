@@ -24,7 +24,7 @@ jobs:
 
     - name: Cache g++
       id: cache-g++
-      uses: actions/cache@v2
+      uses: actions/cache@v5
       with:
         path: /usr/bin/g++
         key: ${{ runner.os }}-g++
@@ -36,7 +36,7 @@ jobs:
 
     - name: Cache nuitka
       id: cache-nuitka
-      uses: actions/cache@v2
+      uses: actions/cache@v5
       with:
         path: ~/.cache/nuitka
         key: ${{ runner.os }}-nuitka-${{ hashFiles('main.py') }}
